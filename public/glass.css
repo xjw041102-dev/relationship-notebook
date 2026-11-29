@@ -1,0 +1,8 @@
+/* Glass is confined to empty decorative layers; text and controls stay crisp. */
+.glass-material{position:absolute!important;z-index:-1;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important;box-sizing:border-box;line-height:0;box-shadow:none!important;border-radius:26px;--glass-tint-rgb:245 245 247;--glass-tint:.52;--glass-rim:0;--glass-blur:3px;--glass-blur-fallback:10px;--glass-saturation:115%;--glass-shadow:none;--glass-text-shadow:none}
+.glass-material *{pointer-events:none!important}
+aside>.glass-material{--glass-tint-rgb:231 232 237;--glass-tint:.72}
+.has-glass>.sq-frame>.sq-fill{background-color:transparent!important}
+.has-glass>.sq-frame{z-index:0!important}
+.has-glass>.glass-material{z-index:-1}
+@media(prefers-reduced-transparency:reduce){.glass-material{--glass-tint:1}}

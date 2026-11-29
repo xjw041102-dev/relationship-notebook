@@ -1,0 +1,27 @@
+/* Decorative surfaces keep the existing boxes, layout and hit targets. */
+body .sq-host{background:transparent!important;border-color:transparent!important;box-shadow:none!important;isolation:isolate;overflow:visible!important}
+.sq-frame,.sq-fill{display:block!important;position:absolute!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important;line-height:0!important}
+.sq-frame{z-index:-1!important;background:transparent!important}.sq-fill{inset:0!important}
+.sq-frame>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.sq-frame[hidden]{display:none!important}
+.card.sq-host:has(.more-menu[open]){z-index:12}
+body aside{background:#e7e8ed;color:#243049}
+body aside .brand{color:#243049}
+body nav button{color:#5f6a80}
+body nav button:hover{background:#dde0e7;color:#253049}
+body nav button[data-page=today].active{background:#fde2d7;color:#984b38}
+body nav button[data-page=people].active{background:#d8f0e7;color:#206c5b}
+body nav button[data-page=settings].active{background:#e9def7;color:#76519e}
+body nav button[data-page=today] .nav-icon{color:#bd6249}
+body nav button[data-page=people] .nav-icon{color:#238773}
+body nav button[data-page=settings] .nav-icon{color:#8b61b5}
+body .aside-note,body .aside-note small{color:#697184}
+body select:not([multiple]){appearance:none;-webkit-appearance:none;padding-right:32px!important;vertical-align:middle}
+body .sq-control{box-shadow:none}
+body .people-list{border-radius:22px;box-shadow:0 2px 3px rgba(38,51,75,.025),0 7px 15px rgba(38,51,75,.035)}
+#content.sq-tall{position:relative;isolation:isolate}
+#content.sq-tall:before{content:'';position:absolute;inset:-12px;z-index:-1;pointer-events:none;border:1px solid #d9dce4;border-radius:26px;background:#f5f5f7;box-shadow:0 2px 3px rgba(38,51,75,.025),0 7px 15px rgba(38,51,75,.035)}
+dialog{border-radius:22px;box-shadow:0 2px 3px rgba(38,51,75,.025),0 7px 15px rgba(38,51,75,.035)}
+.constellation-stage{overflow:hidden}
+@media(max-width:700px){body aside.sq-host{z-index:30}#content.sq-tall:before{inset:-5px}body nav{border-radius:18px}}
+@media(forced-colors:active){body .sq-host{border-color:CanvasText!important}.sq-frame{display:none!important}body .sq-control{background:Canvas!important;border-color:CanvasText!important}body select:not([multiple]){appearance:auto}}
