@@ -1,3 +1,11 @@
+## Relationship Notebook
+
+A local-first contact journal for remembering conversations, birthdays, and follow-ups. Start with a name, add context after each meeting, and see who you wanted to contact next.
+
+**Example.** After a campus workshop, record what you discussed with a teammate and set a reminder to follow up next week. The interface and guide below are in Chinese.
+
+---
+
 # 联系簿 · Relationship Notebook
 
 一个中文个人联系簿，用来记住上次聊了什么、谁快过生日，以及和谁还有一次人情要回。可以只填姓名，等下次见面再慢慢补全。无需注册，首次打开是空通讯录。
